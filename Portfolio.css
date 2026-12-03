@@ -451,6 +451,11 @@ li{
     height: 100px;
 }
 
+.cardsMini img{
+  width: 30px;
+  height: 30px;
+}
+
   .infos{
     width: 90vw;
     height: 950px;
