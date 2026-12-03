@@ -38,8 +38,14 @@ main{
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-direction: column;
     flex-wrap: wrap;
     height: 60vw;
+}
+
+.editdelete{
+  display: flex;
+  justify-content: space-between;
 }
 
 header {
